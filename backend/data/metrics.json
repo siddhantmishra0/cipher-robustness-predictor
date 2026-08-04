@@ -1,0 +1,75 @@
+{
+  "accuracy": 0.92,
+  "precision": 0.9214,
+  "recall": 0.9214,
+  "f1": 0.9179,
+  "confusion_matrix": [
+    [
+      57,
+      0,
+      3
+    ],
+    [
+      0,
+      70,
+      0
+    ],
+    [
+      13,
+      0,
+      57
+    ]
+  ],
+  "classes": [
+    "Moderate",
+    "Strong",
+    "Weak"
+  ],
+  "class_report": {
+    "Moderate": {
+      "precision": 0.8142857142857143,
+      "recall": 0.95,
+      "f1-score": 0.8769230769230769,
+      "support": 60.0
+    },
+    "Strong": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 70.0
+    },
+    "Weak": {
+      "precision": 0.95,
+      "recall": 0.8142857142857143,
+      "f1-score": 0.8769230769230769,
+      "support": 70.0
+    },
+    "accuracy": 0.92,
+    "macro avg": {
+      "precision": 0.9214285714285714,
+      "recall": 0.9214285714285714,
+      "f1-score": 0.9179487179487179,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.9267857142857143,
+      "recall": 0.92,
+      "f1-score": 0.92,
+      "support": 200.0
+    }
+  },
+  "cv_mean": 0.935,
+  "cv_std": 0.01,
+  "dataset_size": 1000,
+  "feature_importances": {
+    "entropy": 0.124304,
+    "index_of_coincidence": 0.231303,
+    "char_freq_variance": 0.18165,
+    "repetition_ratio": 0.171396,
+    "bigram_repetition": 0.042663,
+    "trigram_repetition": 0.122435,
+    "compression_ratio": 0.052797,
+    "ciphertext_length": 0.03526,
+    "unique_char_ratio": 0.038191
+  }
+}
